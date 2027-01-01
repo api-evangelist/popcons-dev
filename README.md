@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Popcons is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://popcons.dev/
+Popcons provides a library of over 800 animated icons and 600+ React and Tailwind components, each with built‑in sound and customizable animation. The assets are delivered via a CLI or hosted MCP server that AI coding agents such as Claude Code, Cursor, Codex, Windsurf and Copilot can install directly into web projects. A one‑time payment grants a lifetime license with updates and exports to formats including SVG, Vue, CSS, HTML, Lottie, Rive and Figma.
+
+**Areas:** Company · AnimatedIcons · ReactComponents · UIAssets · AIIntegration · Pricing
+
+## Popcons on APIs.io
+
+Everything profiled for Popcons is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/popcons-dev/](https://apis.io/providers/popcons-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Popcons API](https://apis.io/apis/popcons-dev/popcons-api/) — Popcons provides animated icon assets and developer tools as documented.
+- [Popcons API](https://apis.io/apis/popcons-dev/popcons-dev-api/) — Popcons API as documented publicly. Contract generated from the documentation by API Evangelist (2027-01-01); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Popcons API Rules](https://apis.io/rules/popcons-dev/popcons-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Popcons Domain Security](https://apis.io/security/popcons-dev/popcons-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Popcons Plans Pricing](https://apis.io/plans/popcons-dev/popcons-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://popcons.dev/)
+- [Documentation](https://popcons.dev/docs)
+- [Getting started](https://popcons.dev/docs/getting-started)
+- [Pricing](https://popcons.dev/pricing)
+- [Changelog](https://popcons.dev/changelog)
+- [Security](https://popcons.dev/icons/category/security)
+- [Terms of service](https://popcons.dev/terms)
+- [Privacy policy](https://popcons.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 46.4** — developing · rubric 0.47.0 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 41.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 40.9 |
+
+**Agent readiness 37.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 25.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/popcons-dev/](https://apis.io/providers/popcons-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Popcons: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/popcons-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
